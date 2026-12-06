@@ -430,6 +430,14 @@ img {
   letter-spacing: -0.01em;
 }
 
+.hero__experience {
+  margin-bottom: var(--space-sm);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1.6;
+}
+
 .hero__education {
   display: flex;
   flex-direction: column;
