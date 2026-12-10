@@ -222,21 +222,11 @@
     });
   }
 
-  function revealHero() {
-    const hero = document.getElementById('hero');
-    if (!hero) return;
-
-    requestAnimationFrame(() => {
-      hero.classList.add('hero--visible');
-    });
-  }
-
   function init() {
     initMobileNavigation();
     initCertificates();
     initFooterYear();
     initLanguageSwitches();
-    revealHero();
   }
 
   if (document.readyState === 'loading') {

@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../style.css?v=20261210-performance">
+  <link rel="preload" as="image" fetchpriority="high"
+    imagesrcset="../assets/photo-formal-260.webp 260w, ../assets/photo-formal-440.webp 440w"
+    imagesizes="(max-width: 480px) 130px, (max-width: 768px) 160px, 220px">
+  <script src="../app.js?v=20261210-performance" defer></script>
   <meta name="description" content="Игорь Калинин — Backend &amp; Data Developer. Проекты на Python, FastAPI, PostgreSQL, в анализе данных и машинном обучении.">
   <meta name="author" content="Игорь Калинин">
   <title>Игорь Калинин — Backend &amp; Data Developer</title>
@@ -45,11 +51,6 @@
       }
     }
   </script>
-  <script>document.documentElement.classList.add('js');</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261210-portrait">
 </head>
 <body data-modal-close-label="Закрыть окно">
   <nav class="nav" id="nav" aria-label="Основная навигация">
@@ -172,7 +173,10 @@
       </div>
       <div class="hero__photo-wrapper">
         <div class="hero__photo">
-          <img src="../assets/photo-formal-202612.webp" alt="Игорь Калинин" width="880" height="1321">
+          <img src="../assets/photo-formal-440.webp"
+            srcset="../assets/photo-formal-260.webp 260w, ../assets/photo-formal-440.webp 440w"
+            sizes="(max-width: 480px) 130px, (max-width: 768px) 160px, 220px"
+            alt="Игорь Калинин" width="440" height="440" fetchpriority="high">
         </div>
       </div>
     </div>
@@ -300,35 +304,35 @@
         <h2 class="section__title">Сертификаты</h2>
         <div class="section__content certificates__grid">
           <button class="certificate" type="button" aria-label="Открыть документ: «Молодёжь. Наука. Творчество»: 1-е место" data-certificate-image="../assets/certificates/digital-edu-youth-science-creativity-1-place-2026.webp" data-certificate-title="«Молодёжь. Наука. Творчество»: 1-е место" data-certificate-meta="СВФУ / форум DIGITAL EDU · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/digital-edu-youth-science-creativity-1-place-2026.webp" alt="Диплом за 1-е место на конференции «Молодёжь. Наука. Творчество»" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/digital-edu-youth-science-creativity-1-place-2026.webp" alt="Диплом за 1-е место на конференции «Молодёжь. Наука. Творчество»" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">«Молодёжь. Наука. Творчество»: 1-е место</span><span class="certificate__meta">СВФУ / форум DIGITAL EDU · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Открыть сертификат: ИТ-диктант PRO, 100 из 100 баллов" data-certificate-image="../assets/certificates/it-dictation-pro-100.webp" data-certificate-title="ИТ-диктант PRO: 100 из 100 баллов" data-certificate-meta="Минцифры России / ИТ-диктант · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/it-dictation-pro-100.webp" alt="Сертификат ИТ-диктант PRO с результатом 100 из 100 баллов" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/it-dictation-pro-100.webp" alt="Сертификат ИТ-диктант PRO с результатом 100 из 100 баллов" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">ИТ-диктант PRO: 100 из 100 баллов</span><span class="certificate__meta">Минцифры России / ИТ-диктант · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Открыть сертификат: Прикладное программирование if...else: 2 место" data-certificate-image="../assets/certificates/braim-if-else-final-2-place.webp" data-certificate-title="Прикладное программирование if...else: 2 место" data-certificate-meta="BRAIM / ИТ-Планета · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/braim-if-else-final-2-place.webp" alt="Сертификат за 2 место в прикладном программировании if...else" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/braim-if-else-final-2-place.webp" alt="Сертификат за 2 место в прикладном программировании if...else" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Прикладное программирование if...else: 2 место</span><span class="certificate__meta">BRAIM / ИТ-Планета · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Открыть сертификат: Lenta Tech Life Hack" data-certificate-image="../assets/certificates/lenta-tech-life-hack.webp" data-certificate-title="Lenta Tech Life Hack" data-certificate-meta="Lenta Tech / Changellenge · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/lenta-tech-life-hack.webp" alt="Сертификат Lenta Tech Life Hack" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/lenta-tech-life-hack.webp" alt="Сертификат Lenta Tech Life Hack" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Lenta Tech Life Hack</span><span class="certificate__meta">Lenta Tech / Changellenge · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Открыть сертификат: Интерактивный тренажер по SQL" data-certificate-image="../assets/certificates/stepik-sql-trainer.webp" data-certificate-title="Интерактивный тренажер по SQL" data-certificate-meta="Stepik / ДВФУ · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/stepik-sql-trainer.webp" alt="Сертификат интерактивного тренажера по SQL" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/stepik-sql-trainer.webp" alt="Сертификат интерактивного тренажера по SQL" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Интерактивный тренажер по SQL</span><span class="certificate__meta">Stepik / ДВФУ · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Открыть сертификат: AI Business SPB: 3 место" data-certificate-image="../assets/certificates/ai-business-spb-prize.png" data-certificate-title="AI Business SPB: 3 место" data-certificate-meta="Yandex AI Studio / ИТ-Диалог · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/ai-business-spb-prize.png" alt="Сертификат за 3 место в AI Business SPB" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/ai-business-spb-prize.webp" alt="Сертификат за 3 место в AI Business SPB" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">AI Business SPB: 3 место</span><span class="certificate__meta">Yandex AI Studio / ИТ-Диалог · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Открыть сертификат: СУБД Postgres Pro" data-certificate-image="../assets/certificates/braim-postgres-pro.png" data-certificate-title="СУБД Postgres Pro" data-certificate-meta="BRAIM / ИТ-Планета · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/braim-postgres-pro.png" alt="Сертификат СУБД Postgres Pro" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/braim-postgres-pro.webp" alt="Сертификат СУБД Postgres Pro" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">СУБД Postgres Pro</span><span class="certificate__meta">BRAIM / ИТ-Планета · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Открыть документ: Кубок CTF России: отборочный этап" data-certificate-image="../assets/certificates/ctf-cup-russia-qualifier-2026.webp" data-certificate-title="Кубок CTF России: отборочный этап" data-certificate-meta="Всероссийские соревнования по информационной безопасности · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/ctf-cup-russia-qualifier-2026.webp" alt="Сертификат участника отборочного этапа Кубка CTF России" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/ctf-cup-russia-qualifier-2026.webp" alt="Сертификат участника отборочного этапа Кубка CTF России" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Кубок CTF России: отборочный этап</span><span class="certificate__meta">Всероссийские соревнования по информационной безопасности · 2026</span></span>
           </button>
         </div>
@@ -347,6 +351,5 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=20260714-seo"></script>
 </body>
 </html>

@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../style.css?v=20261210-performance">
+  <link rel="preload" as="image" fetchpriority="high"
+    imagesrcset="../assets/photo-formal-260.webp 260w, ../assets/photo-formal-440.webp 440w"
+    imagesizes="(max-width: 480px) 130px, (max-width: 768px) 160px, 220px">
+  <script src="../app.js?v=20261210-performance" defer></script>
   <meta name="description" content="Igor Kalinin — Backend &amp; Data Developer. Explore projects built with Python, FastAPI, PostgreSQL, data analysis, and machine learning.">
   <meta name="author" content="Igor Kalinin">
   <title>Igor Kalinin — Backend &amp; Data Developer</title>
@@ -45,11 +51,6 @@
       }
     }
   </script>
-  <script>document.documentElement.classList.add('js');</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261210-portrait">
 </head>
 <body data-modal-close-label="Close dialog">
   <nav class="nav" id="nav" aria-label="Main navigation">
@@ -172,7 +173,10 @@
       </div>
       <div class="hero__photo-wrapper">
         <div class="hero__photo">
-          <img src="../assets/photo-formal-202612.webp" alt="Igor Kalinin" width="880" height="1321">
+          <img src="../assets/photo-formal-440.webp"
+            srcset="../assets/photo-formal-260.webp 260w, ../assets/photo-formal-440.webp 440w"
+            sizes="(max-width: 480px) 130px, (max-width: 768px) 160px, 220px"
+            alt="Igor Kalinin" width="440" height="440" fetchpriority="high">
         </div>
       </div>
     </div>
@@ -300,35 +304,35 @@
         <h2 class="section__title">Certificates</h2>
         <div class="section__content certificates__grid">
           <button class="certificate" type="button" aria-label="Open document: Youth. Science. Creativity: 1st Place" data-certificate-image="../assets/certificates/digital-edu-youth-science-creativity-1-place-2026.webp" data-certificate-title="Youth. Science. Creativity: 1st Place" data-certificate-meta="NEFU / DIGITAL EDU Forum · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/digital-edu-youth-science-creativity-1-place-2026.webp" alt="First-place diploma from the Youth. Science. Creativity conference" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/digital-edu-youth-science-creativity-1-place-2026.webp" alt="First-place diploma from the Youth. Science. Creativity conference" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Youth. Science. Creativity: 1st Place</span><span class="certificate__meta">NEFU / DIGITAL EDU Forum · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Open certificate: IT Dictation PRO, 100 out of 100 points" data-certificate-image="../assets/certificates/it-dictation-pro-100.webp" data-certificate-title="IT Dictation PRO: 100/100" data-certificate-meta="Russian Ministry of Digital Development / IT Dictation · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/it-dictation-pro-100.webp" alt="IT Dictation PRO certificate with a score of 100 out of 100" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/it-dictation-pro-100.webp" alt="IT Dictation PRO certificate with a score of 100 out of 100" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">IT Dictation PRO: 100/100</span><span class="certificate__meta">Russian Ministry of Digital Development / IT Dictation · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Open certificate: Applied Programming if...else, 2nd place" data-certificate-image="../assets/certificates/braim-if-else-final-2-place.webp" data-certificate-title="Applied Programming if...else: 2nd Place" data-certificate-meta="BRAIM / IT-Planeta · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/braim-if-else-final-2-place.webp" alt="Certificate for second place in Applied Programming if...else" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/braim-if-else-final-2-place.webp" alt="Certificate for second place in Applied Programming if...else" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Applied Programming if...else: 2nd Place</span><span class="certificate__meta">BRAIM / IT-Planeta · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Open certificate: Lenta Tech Life Hack" data-certificate-image="../assets/certificates/lenta-tech-life-hack.webp" data-certificate-title="Lenta Tech Life Hack" data-certificate-meta="Lenta Tech / Changellenge · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/lenta-tech-life-hack.webp" alt="Lenta Tech Life Hack certificate" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/lenta-tech-life-hack.webp" alt="Lenta Tech Life Hack certificate" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Lenta Tech Life Hack</span><span class="certificate__meta">Lenta Tech / Changellenge · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Open certificate: Interactive SQL Trainer" data-certificate-image="../assets/certificates/stepik-sql-trainer.webp" data-certificate-title="Interactive SQL Trainer" data-certificate-meta="Stepik / FEFU · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/stepik-sql-trainer.webp" alt="Interactive SQL Trainer certificate" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/stepik-sql-trainer.webp" alt="Interactive SQL Trainer certificate" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Interactive SQL Trainer</span><span class="certificate__meta">Stepik / FEFU · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Open certificate: AI Business SPB, 3rd place" data-certificate-image="../assets/certificates/ai-business-spb-prize.png" data-certificate-title="AI Business SPB: 3rd Place" data-certificate-meta="Yandex AI Studio / IT-Dialog · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/ai-business-spb-prize.png" alt="Certificate for third place at AI Business SPB" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/ai-business-spb-prize.webp" alt="Certificate for third place at AI Business SPB" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">AI Business SPB: 3rd Place</span><span class="certificate__meta">Yandex AI Studio / IT-Dialog · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Open certificate: Postgres Pro DBMS" data-certificate-image="../assets/certificates/braim-postgres-pro.png" data-certificate-title="Postgres Pro DBMS" data-certificate-meta="BRAIM / IT-Planeta · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/braim-postgres-pro.png" alt="Postgres Pro DBMS certificate" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/braim-postgres-pro.webp" alt="Postgres Pro DBMS certificate" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Postgres Pro DBMS</span><span class="certificate__meta">BRAIM / IT-Planeta · 2026</span></span>
           </button>
           <button class="certificate" type="button" aria-label="Open document: Russian CTF Cup: Qualifying Round" data-certificate-image="../assets/certificates/ctf-cup-russia-qualifier-2026.webp" data-certificate-title="Russian CTF Cup: Qualifying Round" data-certificate-meta="National Information Security Competition · 2026">
-            <span class="certificate__image"><img src="../assets/certificates/ctf-cup-russia-qualifier-2026.webp" alt="Certificate of participation in the qualifying round of the Russian CTF Cup" loading="lazy"></span>
+            <span class="certificate__image"><img src="../assets/certificates/thumbs/ctf-cup-russia-qualifier-2026.webp" alt="Certificate of participation in the qualifying round of the Russian CTF Cup" loading="lazy" decoding="async"></span>
             <span class="certificate__info"><span class="certificate__title">Russian CTF Cup: Qualifying Round</span><span class="certificate__meta">National Information Security Competition · 2026</span></span>
           </button>
         </div>
@@ -347,6 +351,5 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=20260714-seo"></script>
 </body>
 </html>
