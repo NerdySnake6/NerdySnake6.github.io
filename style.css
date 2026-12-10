@@ -1084,6 +1084,10 @@ img {
   pointer-events: auto;
 }
 
+.certificate-modal[hidden] {
+  display: none;
+}
+
 .certificate-modal__dialog {
   position: relative;
   width: min(760px, 100%);
@@ -1165,7 +1169,7 @@ img {
 
 .footer__copy {
   font-size: var(--fs-sm);
-  color: rgba(255, 255, 255, 0.3);
+  color: #94a3b8;
 }
 
 /* ----------------------------------------------------------

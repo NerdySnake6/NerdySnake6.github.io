@@ -152,7 +152,7 @@
 
     function open(certificate) {
       lastFocusedElement = document.activeElement;
-      title.textContent = certificate.title;
+      title.textContent = certificate.title || labels.modalTitle || 'Сертификат';
       meta.textContent = certificate.meta;
       image.src = certificate.image;
       image.alt = certificate.title;
