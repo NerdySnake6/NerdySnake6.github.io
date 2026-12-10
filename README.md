@@ -50,6 +50,7 @@ my-portfolio/
 │   ├── favicon.svg
 │   ├── portfolio-screenshot-en.jpg
 │   ├── photo-cropped-20260425.jpg
+│   ├── photo-formal-202612.webp
 │   └── photo.jpg
 ├── docs/
 │   └── README.md
